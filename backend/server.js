@@ -103,7 +103,7 @@ app.listen(PORT, () => {
   console.log(`
   ╔═══════════════════════════════════╗
   ║     WeatherApp Backend Server     ║
-  ║     Running on port ${PORT}          ║
+  ║     Running on port ${PORT}       ║
   ╚═══════════════════════════════════╝
   `);
 });
